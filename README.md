@@ -61,8 +61,6 @@ py -m pip install -r requirements.txt
 py cybershoke_statistics.py
 ```
 
-Сборка exe: запустите `build.bat` (рядом должен лежать `app_icon.ico`), результат появится в папке `dist`.
-
 ## Где хранятся данные
 
 База, настройки и журнал лежат на вашем компьютере в `%LOCALAPPDATA%\CybershokeStats`. У каждого пользователя программы своя база.
